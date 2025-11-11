@@ -1,0 +1,221 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+main{
+    background-color:hsl(356, 100%, 66%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+main img{
+    margin-left: 20px;
+}
+main ul li{
+    list-style: none;
+    display: inline;
+    margin: 10px;
+}
+main a{
+    text-decoration: none;
+}
+div{
+    margin: 20px;
+    justify-content: space-between;
+}
+main a{
+    color: whitesmoke;
+}
+div button{
+    background-color:whitesmoke;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+div a{
+    margin-right: 10px;
+    color: l;
+}
+nav{
+    background-color:hsl(356, 100%, 66%);
+    justify-content: center;
+    padding: 40px;
+   text-align: center; 
+   border-bottom-left-radius: 50px;
+}
+nav h1{
+    color: white;
+    font-size: 50px;
+}
+nav p{
+    color: white;
+    margin-top: 10px;
+}
+
+div button a{
+    color: hsl(356, 100%, 66%);
+}
+
+.dog button{
+background-color: white;
+padding: 10px;
+border-radius: 20px;
+border: none;
+margin-top: 10px;
+}
+.dog a{
+    text-decoration: none;
+}
+
+.dog a{
+    color:hsl(356, 100%, 66%);
+}
+.dog .joy{
+    border-style: groove;
+    background-color: transparent;
+}
+.dog .joy a{
+    color: white;
+}
+section  h1{
+     text-align: center;
+     justify-content: center;
+     align-items: center;
+}
+.glass{
+    margin: 0;
+}
+.ball p{
+    width: 60%;
+}
+.ball{
+    display: flex;
+    margin-top: 20px;
+    align-items: center;
+}
+.cord h1{
+    margin-left: 0;
+}
+.goat{
+    margin-left: 70px;
+}
+.goat h2{
+   margin-bottom: 20px; 
+   margin-top: 20px;
+}
+.goat p{
+    line-height: 1.5;
+}
+section h1{
+    margin-top: 20px;
+}
+.young div{
+    display: flex; 
+    align-items: center; 
+}
+.young div h1{
+    width: 40%;
+}
+.young div p{
+margin-right: 20px;
+}
+.young {
+    background-color: blue;
+    padding: -50px;
+    height: 20px;
+}
+.gun{
+    background-color: hsl(237, 17%, 21%);
+    color: white;
+    display: flex;
+    text-align: center;
+    border-top-right-radius: 80px;
+    border-bottom-left-radius: 80px;
+    padding-left: 80px;
+    padding-right:80px ;
+}
+.gun .text{
+    margin: 0 40px 0 40px;
+    text-align: left;
+}
+.gun .text h1{
+font-size: 30px;
+margin-bottom: 30px;
+margin-top: 150px;
+}
+.ikeja{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+}
+section div h1{
+     text-align: left;
+     margin-bottom: 20px;
+}
+section div p{
+    width: 65%;
+    line-height: 1.5;
+}
+footer{
+    display: flex;
+    background-color:hsl(237, 17%, 21%) ;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+footer div h4{
+    color: white;
+    margin-bottom: 10px;
+}
+footer div ul li{
+    list-style: none;
+}
+footer div a{
+    text-decoration: none;
+    color:white;
+    margin-bottom: 10px;
+}
+@media only screen and (max-width:850px){
+    main ul li{
+        display: none;
+    }
+    
+    .ball{
+        flex-direction: column;
+        flex-direction: column-reverse;
+    }
+    .young div{
+        flex-direction: column;
+    }
+    .gun{
+        flex-direction: column;
+    }
+    .ikeja{
+        flex-direction: column;
+        text-align: center;
+    }
+    .ball .goat h2{
+      font-size: 50px;  
+    }
+    .ball .goat p{
+        font-size: 20px;
+    }
+    .gun .text p{
+        font-size: 20px;
+    }
+    section div p{
+        font-size: 20px;
+    }
+    section div{
+        justify-content: center;
+        align-items: center;
+    }
+    footer{
+        flex-direction: column;
+    }
+    .information div{
+margin-left: 130px;
+    }
+}
+
